@@ -7,10 +7,10 @@ from scipy.io.wavfile import write
 import time
 import threading
 
-# Global variables
+
 recording = False
 audio_data = []
-fs = 44100  # Sample rate
+fs = 44100  
 
 def start_recording():
     global recording, audio_data
@@ -50,3 +50,4 @@ status_label = tk.Label(root, text="Idle")
 status_label.pack(pady=10)
 
 root.mainloop()
+
